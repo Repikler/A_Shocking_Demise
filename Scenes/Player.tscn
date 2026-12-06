@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cvppcf8jji8jj"]
+
+[ext_resource type="Script" uid="uid://buw0ruxopydb1" path="res://Scripts/player.gd" id="1_rpqav"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+
+[node name="Node2D" type="Node2D" unique_id=1969243947]
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=345514927]
+script = ExtResource("1_rpqav")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=186212331]
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=753645111]
