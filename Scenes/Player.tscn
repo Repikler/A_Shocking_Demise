@@ -1,8 +1,24 @@
 [gd_scene format=3 uid="uid://cvppcf8jji8jj"]
 
 [ext_resource type="Script" uid="uid://buw0ruxopydb1" path="res://Scripts/player.gd" id="1_rpqav"]
+[ext_resource type="Texture2D" uid="uid://cxqjn2gcn0afr" path="res://icon.svg" id="2_kyqiw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gntrk"]
+atlas = ExtResource("2_kyqiw")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rpqav"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gntrk")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
 
 [node name="Node2D" type="Node2D" unique_id=1969243947]
 
@@ -13,3 +29,7 @@ script = ExtResource("1_rpqav")
 shape = SubResource("RectangleShape2D_g4v7s")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=753645111]
+sprite_frames = SubResource("SpriteFrames_rpqav")
+autoplay = "default"
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1761146981]

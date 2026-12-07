@@ -1,11 +1,15 @@
 extends CharacterBody2D
+@export var speed = 400
+var health = 100
+var reticle : CompressedTexture2D = preload("res://Assets/Sprites/Crosshair.png")
+func _ready() :
+	Input.set_custom_mouse_cursor(reticle)
 
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
+func get_input():
+	var input_direction = Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
+	velocity = input_direction * speed
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+func _physics_process(delta):
+	get_input()
+	move_and_slide()
