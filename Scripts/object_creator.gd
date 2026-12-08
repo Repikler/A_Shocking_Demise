@@ -1,5 +1,8 @@
 class_name ObjectCreator
 extends Node
+@onready var player = $"../Node2D"
+@onready var player_pos = player.position
+@onready var player_global_pos = player.global_position
 @export var create_scene : PackedScene
 @export var action : StringName
 @export var instance_parent : Node2D

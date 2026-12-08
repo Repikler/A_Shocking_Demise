@@ -2,7 +2,6 @@
 
 [ext_resource type="Texture2D" uid="uid://bque4xaj8s4rk" path="res://Assets/Sprites/tileset_blue.png" id="1_s486e"]
 [ext_resource type="PackedScene" uid="uid://cvppcf8jji8jj" path="res://Scenes/Player.tscn" id="2_7yn8b"]
-[ext_resource type="Script" uid="uid://dxd1fh82ykn43" path="res://Scripts/object_creator.gd" id="3_etk83"]
 [ext_resource type="PackedScene" uid="uid://dyooaa7qsf21g" path="res://placeholder.tscn" id="4_qumfl"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7yn8b"]
@@ -213,8 +212,9 @@ tile_set = SubResource("TileSet_yf5fn")
 [node name="Node2D" parent="." unique_id=1969243947 instance=ExtResource("2_7yn8b")]
 position = Vector2(226, 639)
 
-[node name="objectCreator" type="Node" parent="." unique_id=1845144626 node_paths=PackedStringArray("instance_parent")]
-script = ExtResource("3_etk83")
-create_scene = ExtResource("4_qumfl")
-action = &"click"
-instance_parent = NodePath("..")
+[node name="objectCreator" type="Node" parent="." unique_id=1845144626]
+
+[node name="Node2D2" parent="." unique_id=284162211 instance=ExtResource("4_qumfl")]
+
+[editable path="Node2D"]
+[editable path="Node2D2"]
