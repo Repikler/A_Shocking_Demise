@@ -1,4 +1,4 @@
-extends Sprite2D
+extends Area2D
 var speed = 1000
 
 # Called when the node enters the scene tree for the first time.

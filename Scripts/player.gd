@@ -1,6 +1,6 @@
 extends CharacterBody2D
 @export var speed = 400
-@onready var bullet = $"../../Node2D2/Icon"
+@onready var bullet = $"../../Node2D2/Area2D"
 var health = 100
 var reticle : CompressedTexture2D = preload("res://Assets/Sprites/Crosshair.png")
 func _ready() :
