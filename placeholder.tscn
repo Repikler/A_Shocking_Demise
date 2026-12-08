@@ -6,6 +6,5 @@
 [node name="Node2D" type="Node2D" unique_id=284162211]
 
 [node name="Icon" type="Sprite2D" parent="." unique_id=1648081796]
-position = Vector2(3, 8)
 texture = ExtResource("1_a3njk")
 script = ExtResource("2_c3teg")
