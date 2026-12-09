@@ -21,15 +21,20 @@ animations = [{
 }]
 
 [node name="Node2D" type="Node2D" unique_id=1969243947]
+metadata/_tc_uuid = "6495437597092591625"
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=345514927]
 script = ExtResource("1_rpqav")
+metadata/_tc_uuid = "7416368508190051824"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=186212331]
 shape = SubResource("RectangleShape2D_g4v7s")
+metadata/_tc_uuid = "8717851895096655055"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=753645111]
 sprite_frames = SubResource("SpriteFrames_rpqav")
 autoplay = "default"
+metadata/_tc_uuid = "3079772612430185065"
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1761146981]
+metadata/_tc_uuid = "5496391354480053939"

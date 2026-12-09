@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cvppcf8jji8jj" path="res://Scenes/Player.tscn" id="2_7yn8b"]
 [ext_resource type="PackedScene" uid="uid://dyooaa7qsf21g" path="res://Scenes/placeholder.tscn" id="4_qumfl"]
 [ext_resource type="Script" uid="uid://w65ftauv0xa5" path="res://Scenes/area_2d.gd" id="4_r08cw"]
+[ext_resource type="Texture2D" uid="uid://cxqjn2gcn0afr" path="res://icon.svg" id="5_r08cw"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7yn8b"]
 texture = ExtResource("1_s486e")
@@ -197,6 +198,8 @@ texture = ExtResource("1_s486e")
 sources/0 = SubResource("TileSetAtlasSource_etk83")
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
+radius = 2.9436104
+height = 38.962326
 
 [node name="Node2D" type="Node2D" unique_id=816395561]
 metadata/_tc_uuid = "1727409927411250924"
@@ -226,18 +229,30 @@ metadata/_tc_uuid = "314996652411233397"
 position = Vector2(2000, -0.335)
 metadata/_tc_offline_added = true
 
-[node name="Area2D" type="Area2D" parent="." unique_id=1722359819]
+[node name="Enemy" type="Area2D" parent="." unique_id=1722359819]
 script = ExtResource("4_r08cw")
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "8564556025222493912"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1469766233]
-position = Vector2(113, -2)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Enemy" unique_id=1469766233]
+position = Vector2(0, -2)
 scale = Vector2(-18.344818, -2.9772348)
 shape = SubResource("CapsuleShape2D_g4v7s")
 metadata/_tc_offline_added = true
+metadata/_tc_uuid = "1018012421147941231"
 
-[connection signal="body_shape_entered" from="Area2D" to="Node2D/Player" method="_on_area_2d_body_shape_entered"]
-[connection signal="body_shape_entered" from="Area2D" to="Area2D" method="_on_body_shape_entered"]
+[node name="Sprite2D" type="Sprite2D" parent="Enemy" unique_id=721855907]
+texture = ExtResource("5_r08cw")
+metadata/_tc_offline_added = true
+
+[node name="Label" type="Label" parent="." unique_id=1507192061]
+offset_left = -24.0
+offset_top = -136.0
+offset_right = 270.0
+offset_bottom = 3.0
+metadata/_tc_offline_added = true
+
+[connection signal="area_shape_entered" from="Enemy" to="Enemy" method="_on_area_shape_entered"]
 
 [editable path="Node2D"]
 [editable path="Node2D2"]
