@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://bqflicy0wad4r" path="res://Assets/Sprites/Protagwalkleft.png" id="2_kyqiw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
-size = Vector2(10, 22)
+size = Vector2(10, 23)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gntrk"]
 atlas = ExtResource("2_kyqiw")
@@ -62,12 +62,15 @@ script = ExtResource("1_rpqav")
 metadata/_tc_uuid = "7416368508190051824"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=186212331]
-position = Vector2(-1, 3)
+position = Vector2(-1, 1.5)
+scale = Vector2(3, 3)
 shape = SubResource("RectangleShape2D_g4v7s")
 metadata/_tc_uuid = "8717851895096655055"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=753645111]
 texture_filter = 1
+position = Vector2(1, -6)
+scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_rpqav")
 autoplay = "default"
 frame_progress = 0.74656534

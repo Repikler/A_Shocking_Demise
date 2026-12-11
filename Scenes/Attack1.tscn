@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://yd4jfdp6flbo"]
+
+[ext_resource type="Script" uid="uid://dndq0gh0ges4y" path="res://Scripts/DemonSkull.gd" id="1_86d8l"]
+[ext_resource type="Texture2D" uid="uid://jpykoycyhfyg" path="res://Assets/Sprites/DemonSkull.png" id="1_n37il"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n37il"]
+size = Vector2(11.25, 14.5)
+
+[node name="Node2D" type="Node2D" unique_id=356612687]
+
+[node name="DemonSkull" type="Area2D" parent="." unique_id=578610466]
+script = ExtResource("1_86d8l")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DemonSkull" unique_id=664796636]
+position = Vector2(-8, -4)
+scale = Vector2(4, 4)
+shape = SubResource("RectangleShape2D_n37il")
+
+[node name="Sprite2D" type="Sprite2D" parent="DemonSkull" unique_id=837755335]
+texture_filter = 1
+position = Vector2(3, 23)
+scale = Vector2(4, 4)
+texture = ExtResource("1_n37il")

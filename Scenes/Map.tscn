@@ -3,8 +3,10 @@
 [ext_resource type="Texture2D" uid="uid://bque4xaj8s4rk" path="res://Assets/Sprites/tileset_blue.png" id="1_s486e"]
 [ext_resource type="PackedScene" uid="uid://cvppcf8jji8jj" path="res://Scenes/Player.tscn" id="2_7yn8b"]
 [ext_resource type="PackedScene" uid="uid://dyooaa7qsf21g" path="res://Scenes/placeholder.tscn" id="4_qumfl"]
-[ext_resource type="Script" uid="uid://w65ftauv0xa5" path="res://Scenes/area_2d.gd" id="4_r08cw"]
+[ext_resource type="Script" uid="uid://w65ftauv0xa5" path="res://Scripts/area_2d.gd" id="4_r08cw"]
 [ext_resource type="Texture2D" uid="uid://cxqjn2gcn0afr" path="res://icon.svg" id="5_r08cw"]
+[ext_resource type="Script" uid="uid://did6plypgpykm" path="res://Scripts/enemy_attacks.gd" id="6_00287"]
+[ext_resource type="PackedScene" uid="uid://yd4jfdp6flbo" path="res://Scenes/Attack1.tscn" id="7_5t7yc"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7yn8b"]
 texture = ExtResource("1_s486e")
@@ -136,6 +138,8 @@ metadata/_tc_uuid = "314996652411233397"
 position = Vector2(2000, -0.335)
 metadata/_tc_offline_added = true
 
+[node name="Area2D" parent="Node2D2" index="0" unique_id=43013367 groups=["PlayerAttacks"]]
+
 [node name="Enemy" type="Area2D" parent="." unique_id=1722359819]
 script = ExtResource("4_r08cw")
 metadata/_tc_offline_added = true
@@ -164,7 +168,16 @@ process_callback = 0
 wait_time = 0.5
 one_shot = true
 
+[node name="Node2D3" parent="." unique_id=356612687 instance=ExtResource("7_5t7yc")]
+position = Vector2(-2103, -56)
+
+[node name="DemonSkull" parent="Node2D3" index="0" unique_id=578610466 groups=["EnemyAttacks"]]
+
+[node name="EnemyAttacks" type="Node2D" parent="." unique_id=57908538]
+script = ExtResource("6_00287")
+
 [connection signal="area_shape_entered" from="Enemy" to="Enemy" method="_on_area_shape_entered"]
 
 [editable path="Node2D"]
 [editable path="Node2D2"]
+[editable path="Node2D3"]
