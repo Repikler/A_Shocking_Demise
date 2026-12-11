@@ -1,5 +1,6 @@
 extends CharacterBody2D
 @export var speed = 400
+@onready var anim = $AnimatedSprite2D
 @onready var bullet = $"../../Node2D2/Area2D"
 var health = 100
 var reticle : CompressedTexture2D = preload("res://Assets/Sprites/Crosshair.png")
@@ -10,6 +11,7 @@ func _ready() :
 func get_input():
 	var input_direction = Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
 	velocity = input_direction * speed
+		
 
 func _physics_process(delta):
 	get_input()

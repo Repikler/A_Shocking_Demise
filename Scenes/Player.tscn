@@ -1,13 +1,30 @@
 [gd_scene format=3 uid="uid://cvppcf8jji8jj"]
 
 [ext_resource type="Script" uid="uid://buw0ruxopydb1" path="res://Scripts/player.gd" id="1_rpqav"]
-[ext_resource type="Texture2D" uid="uid://cxqjn2gcn0afr" path="res://icon.svg" id="2_kyqiw"]
+[ext_resource type="Texture2D" uid="uid://bqflicy0wad4r" path="res://Assets/Sprites/Protagwalkleft.png" id="2_kyqiw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(10, 22)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gntrk"]
 atlas = ExtResource("2_kyqiw")
-region = Rect2(0, 0, 128, 128)
+region = Rect2(384, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dewec"]
+atlas = ExtResource("2_kyqiw")
+region = Rect2(544, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ixxa"]
+atlas = ExtResource("2_kyqiw")
+region = Rect2(416, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nn08x"]
+atlas = ExtResource("2_kyqiw")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_52ee3"]
+atlas = ExtResource("2_kyqiw")
+region = Rect2(352, 0, 32, 32)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rpqav"]
 animations = [{
@@ -17,6 +34,23 @@ animations = [{
 }],
 "loop": 1,
 "name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dewec")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5ixxa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nn08x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_52ee3")
+}],
+"loop": 1,
+"name": &"walk",
 "speed": 5.0
 }]
 
@@ -28,12 +62,15 @@ script = ExtResource("1_rpqav")
 metadata/_tc_uuid = "7416368508190051824"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=186212331]
+position = Vector2(-1, 3)
 shape = SubResource("RectangleShape2D_g4v7s")
 metadata/_tc_uuid = "8717851895096655055"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Player" unique_id=753645111]
+texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_rpqav")
 autoplay = "default"
+frame_progress = 0.74656534
 metadata/_tc_uuid = "3079772612430185065"
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1761146981]
