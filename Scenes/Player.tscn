@@ -1,10 +1,16 @@
 [gd_scene format=3 uid="uid://cvppcf8jji8jj"]
 
 [ext_resource type="Script" uid="uid://buw0ruxopydb1" path="res://Scripts/player.gd" id="1_rpqav"]
+[ext_resource type="PackedScene" uid="uid://dyooaa7qsf21g" path="res://Scenes/placeholder.tscn" id="2_dewec"]
+[ext_resource type="Texture2D" uid="uid://dwe7m1x2ws7tx" path="res://Assets/Sprites/Protagdead.png" id="2_gntrk"]
 [ext_resource type="Texture2D" uid="uid://bqflicy0wad4r" path="res://Assets/Sprites/Protagwalkleft.png" id="2_kyqiw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
 size = Vector2(10, 23)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bhhdu"]
+atlas = ExtResource("2_gntrk")
+region = Rect2(0, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gntrk"]
 atlas = ExtResource("2_kyqiw")
@@ -28,6 +34,14 @@ region = Rect2(352, 0, 32, 32)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rpqav"]
 animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bhhdu")
+}],
+"loop": 1,
+"name": &"DED",
+"speed": 5.0
+}, {
 "frames": [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_gntrk")
@@ -59,9 +73,12 @@ metadata/_tc_uuid = "6495437597092591625"
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=345514927]
 script = ExtResource("1_rpqav")
+bullet = ExtResource("2_dewec")
 metadata/_tc_uuid = "7416368508190051824"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=186212331]
+[node name="Area2D" type="Area2D" parent="Player" unique_id=1041584616]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player/Area2D" unique_id=186212331]
 position = Vector2(-1, 1.5)
 scale = Vector2(3, 3)
 shape = SubResource("RectangleShape2D_g4v7s")
@@ -72,9 +89,15 @@ texture_filter = 1
 position = Vector2(1, -6)
 scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_rpqav")
+animation = &"DED"
 autoplay = "default"
-frame_progress = 0.74656534
 metadata/_tc_uuid = "3079772612430185065"
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1761146981]
 metadata/_tc_uuid = "5496391354480053939"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1017258558]
+position = Vector2(-1, 1.5)
+scale = Vector2(3, 3)
+shape = SubResource("RectangleShape2D_g4v7s")
+metadata/_tc_uuid = "8717851895096655055"

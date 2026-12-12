@@ -1,8 +1,9 @@
 extends CharacterBody2D
 @export var speed = 400
 @onready var anim = $AnimatedSprite2D
-@onready var bullet = $"../../Node2D2/Area2D"
-var health = 100
+@export var bullet: PackedScene 
+@onready var timer: Timer = $"../../PlayerIframes"
+var health = 3
 var reticle : CompressedTexture2D = preload("res://Assets/Sprites/Crosshair.png")
 @onready var cooldown: Timer = $"../../IFrames"
 func _ready() :
@@ -19,21 +20,38 @@ func _physics_process(_delta):
 	elif velocity.x < 0:
 		anim.flip_h = false
 	get_input()
+	animSelect()
 	move_and_slide()
+	shoot()
 func _process(_delta: float) -> void:
+	updateHealth()
+	if health <= 0:
+		anim.play("DED")
+		set_physics_process(false)
+		
+
+
+func animSelect():
 	if Input.is_action_pressed("ui_left") or Input.is_action_pressed("ui_right") or Input.is_action_pressed("ui_up") or Input.is_action_pressed("ui_down"):
 		anim.play("walk")
 	else:
 		anim.play("default")
+func updateHealth():
+	$"../../CanvasLayer/PlayerHealth".text = "HP:" + str(health)
+	
+func shoot():
 	if Input.is_action_pressed("click") and cooldown.is_stopped():
-		var new_bullet = bullet.duplicate()
-		new_bullet.rotation = get_angle_to(get_global_mouse_position())+1.655
+		var new_bullet = bullet.instantiate()
 		new_bullet.global_position=global_position
+		new_bullet.rotation = global_position.angle_to_point(get_global_mouse_position())
 		new_bullet.visible=true;
 		get_tree().root.add_child(new_bullet)
 		cooldown.start()
 		print(cooldown.time_left)
 
-	
 
-	
+func _on_area_2d_area_shape_entered(_area_rid: RID, _area: Area2D, _area_shape_index: int, _local_shape_index: int) -> void:
+	if _area.is_in_group("EnemyAttacks") and timer.is_stopped():
+		health = health - 1
+		timer.start()
+		print(health)

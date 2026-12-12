@@ -1,7 +1,7 @@
 extends Area2D
-var health = 10
+var health = 50
 var isIframe = false
-@onready var label = $"../Label"
+@onready var label = $"../CanvasLayer/Label"
 @onready var timer: Timer = $"../IFrames"
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -14,7 +14,7 @@ func _process(_delta: float) -> void:
 		get_tree().change_scene_to_file("res://Scenes/startGame.tscn")
 	if isIframe == true:
 		gulpin()
-	label.text = str(health)
+	label.text = "Boss HP: " + str(health)
 func gulpin():
 	await get_tree().create_timer(.5).timeout
 	isIframe = false

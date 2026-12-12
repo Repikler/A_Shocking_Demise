@@ -1,5 +1,5 @@
 extends Node2D
-var canAttack = true
+var canAttack = false
 var attack = 0
 @onready var skull = $"../Node2D3/DemonSkull"
 # Called when the node enters the scene tree for the first time.
@@ -18,5 +18,10 @@ func _process(_delta: float) -> void:
 			new_skull.visible=true;
 			get_tree().root.add_child(new_skull)
 			canAttack = false
-			await get_tree().create_timer(0.5).timeout	
+			await get_tree().create_timer(0.2).timeout	
 			canAttack = true	
+
+
+func _on_start_area_shape_entered(_area_rid: RID, _area: Area2D, _area_shape_index: int, _local_shape_index: int) -> void:
+	if _area.is_in_group("player"):
+		canAttack = true
