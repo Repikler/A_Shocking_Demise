@@ -23,3 +23,13 @@ how I almost died for
             The End
 "
 label_settings = SubResource("LabelSettings_jac7q")
+
+[node name="Label" type="Label" parent="." unique_id=1088099806]
+offset_left = 173.0
+offset_top = 597.0
+offset_right = 874.0
+offset_bottom = 620.0
+text = "Thanks to brandon morgan, dragon studios, cookie cheese, Siednji Leon,and sbs for free assets we used"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=401269308]
+position = Vector2(571, 330)

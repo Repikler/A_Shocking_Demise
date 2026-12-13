@@ -1,5 +1,5 @@
 extends Area2D
-var health = 50
+var health = 400
 var phase2 = false
 @onready var anim = $"../../AnimationPlayer"
 @onready var label = $"../../Label2"

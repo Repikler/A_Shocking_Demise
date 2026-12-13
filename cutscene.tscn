@@ -1,0 +1,291 @@
+[gd_scene format=3 uid="uid://d1japcq0e0lry"]
+
+[ext_resource type="Script" uid="uid://b7mnua56eemvv" path="res://cutscene.gd" id="1_p30sb"]
+[ext_resource type="Texture2D" uid="uid://1k12tuca4cs7" path="res://Assets/Sprites/siednji-leon-3I8gT92ev2g-unsplash.jpg" id="1_ye7fo"]
+[ext_resource type="Texture2D" uid="uid://dgsortgew8gd0" path="res://Assets/Sprites/Fatchudblank.png" id="2_ix241"]
+[ext_resource type="Texture2D" uid="uid://sqvhivxxq6lc" path="res://Assets/Sprites/FatChud'sBrother.png" id="3_8vcau"]
+[ext_resource type="Texture2D" uid="uid://bt8ikwaloge5y" path="res://Assets/Sprites/photo-2026-12-12-20-04-52.jpg" id="4_bl24s"]
+[ext_resource type="Texture2D" uid="uid://0rd4obxd7uot" path="res://Assets/Sprites/CrankItUpTo11.png" id="5_u4yv4"]
+
+[sub_resource type="Animation" id="Animation_u4yv4"]
+resource_name = "LDT"
+length = 25.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 4, 7, 10, 13, 15, 19, 22),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": ["It all happened when I started stream", "I had the perfect stream idea.", "\"If I can't beat this boss in under  5 
+minutes I get shocked\"", "I even  went through the trouble of 
+going upstairs to pick up the collar", "But it all went wrong when my brother
+came in", "", "Everyone knows that if you get hit by 
+a level 11 shock you die!", "I have to beat this boss or else I will 
+never reach Grandmaster."]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 13, 19),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("AnimatedSprite2D:animation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 19),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [&"default", &"shok"]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sprite2D2:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 15, 19),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("AnimatedSprite2D2:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 15, 19),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("AnimatedSprite2D2:animation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(15, 17),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [&"default", &"CIUT11"]
+}
+tracks/6/type = "method"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath(".")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(25),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"_moveon"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_p30sb"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Label:text")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["It all happened when I started stream"]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("AnimatedSprite2D:animation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Sprite2D2:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("AnimatedSprite2D2:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("AnimatedSprite2D2:animation")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [&"default"]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_53jq0"]
+_data = {
+&"LDT": SubResource("Animation_u4yv4"),
+&"RESET": SubResource("Animation_p30sb")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8vcau"]
+atlas = ExtResource("2_ix241")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bl24s"]
+atlas = ExtResource("2_ix241")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bl24s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8vcau")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bl24s")
+}],
+"loop": 1,
+"name": &"shok",
+"speed": 5.0
+}]
+
+[sub_resource type="LabelSettings" id="LabelSettings_u4yv4"]
+font_size = 40
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p30sb"]
+atlas = ExtResource("5_u4yv4")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_53jq0"]
+atlas = ExtResource("5_u4yv4")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3q24f"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p30sb")
+}],
+"loop": 1,
+"name": &"CIUT11",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_53jq0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Cutscene" type="Node2D" unique_id=871927747]
+script = ExtResource("1_p30sb")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=946267154]
+libraries/ = SubResource("AnimationLibrary_53jq0")
+
+[node name="SiednjiLeon3i8gT92Ev2gUnsplash" type="Sprite2D" parent="." unique_id=437913414]
+position = Vector2(576, 324.50003)
+scale = Vector2(0.3, 0.38472223)
+texture = ExtResource("1_ye7fo")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=858907424]
+texture_filter = 1
+position = Vector2(783, 398)
+scale = Vector2(8.213542, 6.453125)
+sprite_frames = SubResource("SpriteFrames_bl24s")
+autoplay = "default"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=826435884]
+visible = false
+texture_filter = 1
+position = Vector2(79, 430)
+scale = Vector2(-13.099039, 11.455394)
+texture = ExtResource("3_8vcau")
+
+[node name="Label" type="Label" parent="." unique_id=739632986]
+offset_left = 365.0
+offset_top = 532.0
+offset_right = 1091.0
+offset_bottom = 645.0
+text = "It all happened when I started stream"
+label_settings = SubResource("LabelSettings_u4yv4")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1893600835]
+visible = false
+position = Vector2(574.49994, 324)
+scale = Vector2(0.9609838, 0.61296296)
+texture = ExtResource("4_bl24s")
+
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." unique_id=1642397081]
+visible = false
+texture_filter = 1
+position = Vector2(394, 294)
+scale = Vector2(4.734375, 4.7656255)
+sprite_frames = SubResource("SpriteFrames_3q24f")
+autoplay = "default"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1704424047]
+position = Vector2(582, 323)

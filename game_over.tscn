@@ -29,3 +29,6 @@ offset_right = 901.0
 offset_bottom = 457.0
 text = "Click to try again"
 label_settings = SubResource("LabelSettings_nitb1")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1546644778]
+position = Vector2(577, 324)

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cryl0fuy3ygg8"]
 
 [ext_resource type="Texture2D" uid="uid://rx3bal87aox6" path="res://Assets/Sprites/Black.png" id="1_3jk23"]
+[ext_resource type="Script" uid="uid://bsk33myr84s10" path="res://Scenes/start_game.gd" id="1_gh0m1"]
 [ext_resource type="FontFile" uid="uid://bit8dmf1e65pl" path="res://Assets/Fonts/GlitchGoblin-2O87v.ttf" id="2_7qmub"]
 
 [sub_resource type="Animation" id="Animation_7qmub"]
@@ -33,6 +34,20 @@ tracks/0/keys = {
 "update": 0,
 "values": [0.0, 1.0]
 }
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(5),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"_start"
+}]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_70c2k"]
 _data = {
@@ -45,6 +60,7 @@ font = ExtResource("2_7qmub")
 font_size = 131
 
 [node name="Node2D" type="Node2D" unique_id=1174612799]
+script = ExtResource("1_gh0m1")
 
 [node name="Black" type="Sprite2D" parent="." unique_id=393887008]
 position = Vector2(584, 323.99997)

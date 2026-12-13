@@ -11,14 +11,14 @@ script = ExtResource("1_5pknu")
 
 [node name="TitleScreenBg" type="Sprite2D" parent="." unique_id=1562188446]
 texture_filter = 1
-position = Vector2(575.5, 324.99997)
-scale = Vector2(11.989583, 12.705881)
+position = Vector2(575.00006, 360.00003)
+scale = Vector2(11.989583, 14.117647)
 texture = ExtResource("1_60k44")
 
 [node name="Label" type="Label" parent="." unique_id=90703975]
 offset_left = 361.0
-offset_top = 23.0
+offset_top = 67.0
 offset_right = 821.0
-offset_bottom = 78.0
+offset_bottom = 122.0
 text = "Click anywhere to begin"
 label_settings = SubResource("LabelSettings_5pknu")
