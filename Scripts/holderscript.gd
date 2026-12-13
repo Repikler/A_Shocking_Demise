@@ -14,4 +14,5 @@ func _process(delta: float) -> void:
 
 func _on_area_entered(_area: Area2D) -> void:
 	if not _area.is_in_group("player"):
+		await get_tree().create_timer(.05).timeout
 		queue_free()

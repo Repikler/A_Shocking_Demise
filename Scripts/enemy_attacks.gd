@@ -2,6 +2,7 @@ extends Node2D
 var canAttack = false
 var theHeavyIsDead = false
 var attack = 0
+var mogus = false
 @onready var bigTimer = $"../The Timer"
 @onready var skull = $"../Node2D3/DemonSkull"
 var isStarted = false
@@ -28,11 +29,12 @@ func _process(_delta: float) -> void:
 
 
 func _on_start_area_shape_entered(_area_rid: RID, _area: Area2D, _area_shape_index: int, _local_shape_index: int) -> void:
-	if _area.is_in_group("player"):
+	if _area.is_in_group("player") and mogus == false:
 		$"../P1Banger".play()
 		canAttack = true
 		bigTimer.start()
 		isStarted = true
+		mogus = true
 func _theHeavyIsVeryDead():
 	theHeavyIsDead = true
 func _theHeavyFinallyDied():
