@@ -26,4 +26,5 @@ label_settings = SubResource("LabelSettings_5pknu")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1629868653]
 stream = ExtResource("3_b7htb")
+volume_db = 3.0
 autoplay = true
