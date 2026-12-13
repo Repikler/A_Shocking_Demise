@@ -10,3 +10,8 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	var forward_direction = Vector2(0, -1).rotated(rotation)
 	position += forward_direction * speed * delta
+
+
+func _on_area_entered(_area: Area2D) -> void:
+	if not _area.is_in_group("player"):
+		queue_free()

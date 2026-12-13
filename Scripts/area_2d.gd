@@ -1,5 +1,5 @@
 extends Area2D
-var health = 100
+var health = 50
 var oneShot = false
 var isIframe = false
 @onready var label = $"../CanvasLayer/Label"
@@ -35,7 +35,3 @@ func _on_area_shape_entered(_area_rid: RID, _area: Area2D, _area_shape_index: in
 			isIframe = true
 		elif isIframe == false and health == 1:
 			health = health - 1
-
-
-func _on_boss_area_2d_area_shape_entered(area_rid: RID, area: Area2D, area_shape_index: int, local_shape_index: int) -> void:
-	pass # Replace with function body.

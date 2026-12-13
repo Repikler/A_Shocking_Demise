@@ -63,8 +63,8 @@ font_size = 131
 script = ExtResource("1_gh0m1")
 
 [node name="Black" type="Sprite2D" parent="." unique_id=393887008]
-position = Vector2(584, 323.99997)
-scale = Vector2(1.2518517, 1.2676922)
+position = Vector2(584, 453.5)
+scale = Vector2(1.2518517, 1.6661539)
 texture = ExtResource("1_3jk23")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1207016199]

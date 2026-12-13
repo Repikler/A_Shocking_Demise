@@ -884,6 +884,7 @@ texture = ExtResource("10_cs4iy")
 
 [node name="bulletShoot" type="AudioStreamPlayer2D" parent="." unique_id=2041448168]
 stream = ExtResource("8_ngcqm")
+volume_db = 0.2
 
 [node name="playerHit" type="AudioStreamPlayer2D" parent="." unique_id=1484887460]
 stream = ExtResource("9_ws1hi")
@@ -937,14 +938,15 @@ stream = ExtResource("18_ejakq")
 
 [node name="P1Banger" type="AudioStreamPlayer2D" parent="." unique_id=1278700993]
 stream = ExtResource("23_dumge")
-volume_db = 3.0
+volume_db = 10.0
 
 [node name="P2Banger" type="AudioStreamPlayer2D" parent="." unique_id=1905939460]
 stream = ExtResource("24_pfmft")
-volume_db = 3.0
+volume_db = 10.0
 parameters/looping = true
 
 [connection signal="area_shape_entered" from="Node2D/Player/Area2D" to="Node2D/Player" method="_on_area_2d_area_shape_entered"]
+[connection signal="area_shape_entered" from="Node2D2/Area2D" to="Enemy" method="_on_area_2d_area_shape_entered"]
 [connection signal="area_shape_entered" from="Enemy" to="Node2D/Player" method="_on_enemy_area_shape_entered"]
 [connection signal="area_shape_entered" from="Enemy" to="Enemy" method="_on_area_shape_entered"]
 [connection signal="area_shape_entered" from="start" to="EnemyAttacks" method="_on_start_area_shape_entered"]
