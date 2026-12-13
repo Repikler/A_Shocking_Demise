@@ -13,7 +13,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	if bigTimer.is_stopped() and isStarted == true:
-		get_tree().change_scene_to_file("res://g_gz.tscn")
+		get_tree().change_scene_to_file("res://Scenes/g_gz.tscn")
 	if canAttack == true and theHeavyIsDead == false:
 		attack = randi_range(1, 1)
 		if attack == 1:

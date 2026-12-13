@@ -857,6 +857,11 @@ one_shot = true
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=26992735]
 
+[node name="Asf" type="Sprite2D" parent="CanvasLayer" unique_id=1904857998]
+position = Vector2(45.00006, 369.00003)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("26_xiqu0")
+
 [node name="Label" type="Label" parent="CanvasLayer" unique_id=1507192061]
 offset_left = 923.0
 offset_top = 26.0
@@ -938,11 +943,6 @@ volume_db = 3.0
 stream = ExtResource("24_pfmft")
 volume_db = 3.0
 parameters/looping = true
-
-[node name="Asf" type="Sprite2D" parent="." unique_id=1904857998]
-position = Vector2(45.00006, 369.00003)
-scale = Vector2(0.05, 0.05)
-texture = ExtResource("26_xiqu0")
 
 [connection signal="area_shape_entered" from="Node2D/Player/Area2D" to="Node2D/Player" method="_on_area_2d_area_shape_entered"]
 [connection signal="area_shape_entered" from="Enemy" to="Node2D/Player" method="_on_enemy_area_shape_entered"]

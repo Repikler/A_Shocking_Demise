@@ -36,7 +36,7 @@ func _process(_delta: float) -> void:
 		anim.play("DED")
 		set_physics_process(false)
 		await get_tree().create_timer(3).timeout
-		get_tree().change_scene_to_file("res://g_gz.tscn")
+		get_tree().change_scene_to_file("res://Scenes/g_gz.tscn")
 		
 
 
@@ -79,5 +79,5 @@ func _endthebanger():
 func _keepemcomin():
 	$"../../P2Banger".play()
 func _endgame():
-	get_tree().change_scene_to_file("res://YouWin.tscn")
+	get_tree().change_scene_to_file("res://Scenes/YouWin.tscn")
 	
