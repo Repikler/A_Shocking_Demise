@@ -20,11 +20,12 @@
 [ext_resource type="Script" uid="uid://bu36dwu6bm2ba" path="res://Scripts/big_boss_attacks.gd" id="15_q4yjo"]
 [ext_resource type="PackedScene" uid="uid://dw32qujmsek7h" path="res://Scenes/wall_attack.tscn" id="16_jdjsr"]
 [ext_resource type="PackedScene" uid="uid://ca5sdw6eenw1p" path="res://Scenes/Labseor.tscn" id="17_6hulr"]
-[ext_resource type="PackedScene" uid="uid://uuk7bluiuyub" path="res://hv_wall.tscn" id="18_dms03"]
+[ext_resource type="PackedScene" uid="uid://uuk7bluiuyub" path="res://Scenes/hv_wall.tscn" id="18_dms03"]
 [ext_resource type="AudioStream" uid="uid://bxvkqgb5urc8w" path="res://Assets/Music/freesound_community-bfg-laser-89662.mp3" id="18_ejakq"]
-[ext_resource type="PackedScene" uid="uid://dy1f1theedalc" path="res://dlaser.tscn" id="19_6kno7"]
+[ext_resource type="PackedScene" uid="uid://dy1f1theedalc" path="res://Scenes/dlaser.tscn" id="19_6kno7"]
 [ext_resource type="AudioStream" uid="uid://b6n3ngbkc5egh" path="res://Assets/Music/phase 1 boss i guess.mp3" id="23_dumge"]
 [ext_resource type="AudioStream" uid="uid://4kdr3ndv3l7p" path="res://Assets/Music/rfiuhbedfdgiou_2.mp3" id="24_pfmft"]
+[ext_resource type="Texture2D" uid="uid://c66w1mn40yfgc" path="res://Assets/Sprites/asf.jpg" id="26_xiqu0"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_00287"]
 texture = ExtResource("1_5t7yc")
@@ -937,6 +938,11 @@ volume_db = 3.0
 stream = ExtResource("24_pfmft")
 volume_db = 3.0
 parameters/looping = true
+
+[node name="Asf" type="Sprite2D" parent="." unique_id=1904857998]
+position = Vector2(45.00006, 369.00003)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("26_xiqu0")
 
 [connection signal="area_shape_entered" from="Node2D/Player/Area2D" to="Node2D/Player" method="_on_area_2d_area_shape_entered"]
 [connection signal="area_shape_entered" from="Enemy" to="Node2D/Player" method="_on_enemy_area_shape_entered"]

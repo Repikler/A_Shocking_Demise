@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://lmx8jxdokc6x"]
 
 [ext_resource type="AudioStream" uid="uid://bc6ue84qqlxcf" path="res://Assets/Music/freesound_community-thunderstorm-lightning-strike-7180-[AudioTrimmer.com].mp3" id="1_lp0ak"]
-[ext_resource type="Script" uid="uid://cvmr6v4bha0au" path="res://g_gz.gd" id="1_m72ok"]
+[ext_resource type="Script" uid="uid://cvmr6v4bha0au" path="res://Scripts/g_gz.gd" id="1_m72ok"]
 [ext_resource type="Texture2D" uid="uid://dtsrghreideth" path="res://Assets/Sprites/brandon-morgan-3qucB7U2l7I-unsplash.jpg" id="2_m72ok"]
 
 [node name="GGz" type="Node2D" unique_id=1422507121]

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bafl5t5t4n1qn"
+path="res://.godot/imported/el trumpet.mp3-d0c763847b7d9fbea9e80426311a3d01.mp3str"
+
+[deps]
+
+source_file="res://Assets/Music/el trumpet.mp3"
+dest_files=["res://.godot/imported/el trumpet.mp3-d0c763847b7d9fbea9e80426311a3d01.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

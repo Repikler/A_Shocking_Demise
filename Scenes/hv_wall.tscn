@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://uuk7bluiuyub"]
 
 [ext_resource type="Texture2D" uid="uid://bijicpwk4sem" path="res://Assets/Sprites/HVwall.png" id="1_gvo2l"]
-[ext_resource type="Script" uid="uid://dyhc7r65csdpt" path="res://h_wall_1.gd" id="1_pbuk7"]
-[ext_resource type="Script" uid="uid://iic2u1wqexux" path="res://v_wall_2.gd" id="3_8s2uu"]
-[ext_resource type="Script" uid="uid://b4e67icwj4cam" path="res://h_wall_3.gd" id="4_1olmp"]
-[ext_resource type="Script" uid="uid://cbotlk4jbarff" path="res://v_wall_4.gd" id="5_nn848"]
+[ext_resource type="Script" uid="uid://dyhc7r65csdpt" path="res://Scripts/h_wall_1.gd" id="1_pbuk7"]
+[ext_resource type="Script" uid="uid://iic2u1wqexux" path="res://Scripts/v_wall_2.gd" id="3_8s2uu"]
+[ext_resource type="Script" uid="uid://b4e67icwj4cam" path="res://Scripts/h_wall_3.gd" id="4_1olmp"]
+[ext_resource type="Script" uid="uid://cbotlk4jbarff" path="res://Scripts/v_wall_4.gd" id="5_nn848"]
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_jjn21"]
 a = Vector2(55, -84)

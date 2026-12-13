@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bumj88thoap2o" path="res://Scenes/main_menu.gd" id="1_5pknu"]
 [ext_resource type="Texture2D" uid="uid://cxv7lnvtqd6i7" path="res://Assets/Sprites/Title Screen BG.png" id="1_60k44"]
+[ext_resource type="AudioStream" uid="uid://bafl5t5t4n1qn" path="res://Assets/Music/el trumpet.mp3" id="3_b7htb"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_5pknu"]
 font_size = 40
@@ -22,3 +23,7 @@ offset_right = 821.0
 offset_bottom = 122.0
 text = "Click anywhere to begin"
 label_settings = SubResource("LabelSettings_5pknu")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1629868653]
+stream = ExtResource("3_b7htb")
+autoplay = true

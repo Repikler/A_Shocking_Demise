@@ -13,7 +13,7 @@ config_version=5
 config/name="FCS"
 run/main_scene="uid://cryl0fuy3ygg8"
 config/features=PackedStringArray("4.8", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="res://Assets/icon.svg"
 
 [display]
 
@@ -325,3 +325,5 @@ create={
 [rendering]
 
 rendering_device/driver.windows="d3d12"
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
