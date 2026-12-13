@@ -1,5 +1,5 @@
 extends Area2D
-var speed = 300
+var speed = 450
 
 
 # Called when the node enters the scene tree for the first time.

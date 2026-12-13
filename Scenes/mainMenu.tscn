@@ -1,3 +1,24 @@
 [gd_scene format=3 uid="uid://dgxfrm4eirs2v"]
 
+[ext_resource type="Script" uid="uid://bumj88thoap2o" path="res://Scenes/main_menu.gd" id="1_5pknu"]
+[ext_resource type="Texture2D" uid="uid://cxv7lnvtqd6i7" path="res://Assets/Sprites/Title Screen BG.png" id="1_60k44"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_5pknu"]
+font_size = 40
+
 [node name="Node2D" type="Node2D" unique_id=2305257]
+script = ExtResource("1_5pknu")
+
+[node name="TitleScreenBg" type="Sprite2D" parent="." unique_id=1562188446]
+texture_filter = 1
+position = Vector2(575.5, 324.99997)
+scale = Vector2(11.989583, 12.705881)
+texture = ExtResource("1_60k44")
+
+[node name="Label" type="Label" parent="." unique_id=90703975]
+offset_left = 361.0
+offset_top = 23.0
+offset_right = 821.0
+offset_bottom = 78.0
+text = "Click anywhere to begin"
+label_settings = SubResource("LabelSettings_5pknu")

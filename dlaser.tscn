@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://dy1f1theedalc"]
+
+[ext_resource type="Texture2D" uid="uid://baf4ye3cimly" path="res://Assets/Sprites/Labeor.png" id="1_g5eir"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g5eir"]
+atlas = ExtResource("1_g5eir")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rqdkr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g5eir")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_188wx"]
+size = Vector2(32.62742, 251.83054)
+
+[node name="Node2D" type="Node2D" unique_id=729712829]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=955605227 groups=["EnemyAttacks"]]
+position = Vector2(86, -58)
+scale = Vector2(2, 2)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Area2D" unique_id=571521807]
+texture_filter = 1
+position = Vector2(126, -127)
+rotation = 0.7853982
+scale = Vector2(1, 2)
+sprite_frames = SubResource("SpriteFrames_rqdkr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=297296754]
+position = Vector2(126.42894, -125.50001)
+rotation = 0.7853982
+scale = Vector2(0.9999999, 0.9999999)
+shape = SubResource("RectangleShape2D_188wx")
+
+[node name="Area2D2" type="Area2D" parent="." unique_id=1167076467 groups=["EnemyAttacks"]]
+position = Vector2(-31, -53)
+rotation = -1.5707964
+scale = Vector2(2, 2)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Area2D2" unique_id=1813256170]
+texture_filter = 1
+position = Vector2(126, -127)
+rotation = 0.7853982
+scale = Vector2(1, 2)
+sprite_frames = SubResource("SpriteFrames_rqdkr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2" unique_id=1995055442]
+position = Vector2(126.42894, -125.50001)
+rotation = 0.7853982
+scale = Vector2(0.9999999, 0.9999999)
+shape = SubResource("RectangleShape2D_188wx")
+
+[node name="Area2D3" type="Area2D" parent="." unique_id=1090553032 groups=["EnemyAttacks"]]
+position = Vector2(-27, 32)
+rotation = -3.1415927
+scale = Vector2(2, 2)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Area2D3" unique_id=1466834117]
+texture_filter = 1
+position = Vector2(126, -127)
+rotation = 0.7853982
+scale = Vector2(1, 2)
+sprite_frames = SubResource("SpriteFrames_rqdkr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D3" unique_id=725648197]
+position = Vector2(126.42894, -125.50001)
+rotation = 0.7853982
+scale = Vector2(0.9999999, 0.9999999)
+shape = SubResource("RectangleShape2D_188wx")
+
+[node name="Area2D4" type="Area2D" parent="." unique_id=2025764718 groups=["EnemyAttacks"]]
+position = Vector2(68, 43)
+rotation = 1.5707964
+scale = Vector2(2, 2)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Area2D4" unique_id=561636928]
+texture_filter = 1
+position = Vector2(126, -127)
+rotation = 0.7853982
+scale = Vector2(1, 2)
+sprite_frames = SubResource("SpriteFrames_rqdkr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D4" unique_id=262078180]
+position = Vector2(126.42894, -125.50001)
+rotation = 0.7853982
+scale = Vector2(0.9999999, 0.9999999)
+shape = SubResource("RectangleShape2D_188wx")

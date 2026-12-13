@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://cilodtbyypnug"]
+
+[ext_resource type="Texture2D" uid="uid://rx3bal87aox6" path="res://Assets/Sprites/Black.png" id="1_oruqf"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jac7q"]
+font_size = 40
+
+[node name="Node2D" type="Node2D" unique_id=1822722853]
+
+[node name="Black" type="Sprite2D" parent="." unique_id=4251281]
+position = Vector2(596, 325)
+scale = Vector2(2, 2)
+texture = ExtResource("1_oruqf")
+
+[node name="Label" type="Label" parent="Black" unique_id=2123515109]
+offset_left = -237.0
+offset_top = -131.0
+offset_right = 221.0
+offset_bottom = 98.0
+text = "And that's the story of 
+how I almost died for 
+           CONTENT
+            The End
+"
+label_settings = SubResource("LabelSettings_jac7q")

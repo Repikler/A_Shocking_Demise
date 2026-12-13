@@ -1,0 +1,101 @@
+[gd_scene format=3 uid="uid://ca5sdw6eenw1p"]
+
+[ext_resource type="Texture2D" uid="uid://baf4ye3cimly" path="res://Assets/Sprites/Labeor.png" id="1_jjn21"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n3mwj"]
+atlas = ExtResource("1_jjn21")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_68vpo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n3mwj")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7s5dn"]
+size = Vector2(33, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jjn21"]
+atlas = ExtResource("1_jjn21")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_n3mwj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jjn21")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_68vpo"]
+size = Vector2(256, 31)
+
+[node name="Node2D" type="Node2D" unique_id=200464726]
+
+[node name="LaserDir1" type="Area2D" parent="." unique_id=588233551 groups=["EnemyAttacks"]]
+scale = Vector2(2, 2)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="LaserDir1" unique_id=258199761]
+texture_filter = 1
+position = Vector2(1, -223)
+scale = Vector2(1, 2)
+sprite_frames = SubResource("SpriteFrames_68vpo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LaserDir1" unique_id=1887287882]
+position = Vector2(1, -221)
+shape = SubResource("RectangleShape2D_7s5dn")
+
+[node name="LaserDir2" type="Area2D" parent="." unique_id=1664317194 groups=["EnemyAttacks"]]
+position = Vector2(147, 2)
+scale = Vector2(2, 2)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="LaserDir2" unique_id=123386186]
+position = Vector2(158.5, -8)
+scale = Vector2(2, 1)
+sprite_frames = SubResource("SpriteFrames_n3mwj")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LaserDir2" unique_id=908915539]
+texture_filter = 1
+position = Vector2(155, 0)
+shape = SubResource("RectangleShape2D_68vpo")
+
+[node name="LaserDir3" type="Area2D" parent="." unique_id=711633609 groups=["EnemyAttacks"]]
+position = Vector2(-633, -25)
+scale = Vector2(2, 2)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="LaserDir3" unique_id=2131551410]
+texture_filter = 1
+position = Vector2(86.5, 14)
+rotation = 3.1415927
+scale = Vector2(2, 1)
+sprite_frames = SubResource("SpriteFrames_n3mwj")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LaserDir3" unique_id=1038890675]
+position = Vector2(86, 6)
+shape = SubResource("RectangleShape2D_68vpo")
+
+[node name="LaserDir4" type="Area2D" parent="." unique_id=1027536594 groups=["EnemyAttacks"]]
+position = Vector2(-2, 631)
+scale = Vector2(2, 2)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="LaserDir4" unique_id=1669715545]
+texture_filter = 1
+position = Vector2(1, -89)
+rotation = 3.1415927
+scale = Vector2(1, 2)
+sprite_frames = SubResource("SpriteFrames_68vpo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LaserDir4" unique_id=1759923093]
+position = Vector2(1, -88)
+rotation = 3.1415927
+shape = SubResource("RectangleShape2D_7s5dn")

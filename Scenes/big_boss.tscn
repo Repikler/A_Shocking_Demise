@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://bd2eksxuknv0k"]
+
+[ext_resource type="Script" uid="uid://coo87xctfy8pm" path="res://Scripts/boss_area_2d.gd" id="1_da3ur"]
+[ext_resource type="Texture2D" uid="uid://038cojme3tb" path="res://Assets/Sprites/Demon true form.png" id="1_wenfl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_da3ur"]
+size = Vector2(65, 62)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g2jd8"]
+atlas = ExtResource("1_wenfl")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vkejo"]
+atlas = ExtResource("1_wenfl")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_orhgc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g2jd8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vkejo")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="bigBoss" type="Node2D" unique_id=340816554]
+
+[node name="BossArea2D" type="Area2D" parent="." unique_id=1211049519]
+scale = Vector2(3, 3)
+script = ExtResource("1_da3ur")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BossArea2D" unique_id=1859398812]
+position = Vector2(0.5, -2)
+shape = SubResource("RectangleShape2D_da3ur")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="BossArea2D" unique_id=746800790]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_orhgc")
+autoplay = "default"
+frame_progress = 0.57917744

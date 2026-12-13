@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://b813a5ke0wfj0"]
+
+[ext_resource type="Texture2D" uid="uid://doqmlanhwdxc1" path="res://Assets/Sprites/boss_transition.png" id="1_06aly"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xh3v2"]
+atlas = ExtResource("1_06aly")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y27mk"]
+atlas = ExtResource("1_06aly")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eeg5x"]
+atlas = ExtResource("1_06aly")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y35l4"]
+atlas = ExtResource("1_06aly")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uicxx"]
+atlas = ExtResource("1_06aly")
+region = Rect2(512, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3el45"]
+atlas = ExtResource("1_06aly")
+region = Rect2(640, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r3lie"]
+atlas = ExtResource("1_06aly")
+region = Rect2(768, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2eos4"]
+atlas = ExtResource("1_06aly")
+region = Rect2(896, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q0jtm"]
+atlas = ExtResource("1_06aly")
+region = Rect2(1024, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g0shc"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"Default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xh3v2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xh3v2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y27mk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_eeg5x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y35l4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uicxx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3el45")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r3lie")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2eos4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q0jtm")
+}],
+"loop": 0,
+"name": &"Go",
+"speed": 1.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=868637930]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=398690908]
+texture_filter = 1
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_g0shc")
+animation = &"Default"
+autoplay = "Default"

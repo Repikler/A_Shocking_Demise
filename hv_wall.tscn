@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://uuk7bluiuyub"]
+
+[ext_resource type="Texture2D" uid="uid://bijicpwk4sem" path="res://Assets/Sprites/HVwall.png" id="1_gvo2l"]
+[ext_resource type="Script" uid="uid://dyhc7r65csdpt" path="res://h_wall_1.gd" id="1_pbuk7"]
+[ext_resource type="Script" uid="uid://iic2u1wqexux" path="res://v_wall_2.gd" id="3_8s2uu"]
+[ext_resource type="Script" uid="uid://b4e67icwj4cam" path="res://h_wall_3.gd" id="4_1olmp"]
+[ext_resource type="Script" uid="uid://cbotlk4jbarff" path="res://v_wall_4.gd" id="5_nn848"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_jjn21"]
+a = Vector2(55, -84)
+b = Vector2(-57, -84)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pbuk7"]
+atlas = ExtResource("1_gvo2l")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8s2uu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pbuk7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_n3mwj"]
+a = Vector2(-66, -77)
+b = Vector2(-66, 35)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1olmp"]
+atlas = ExtResource("1_gvo2l")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nn848"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1olmp")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="HVWall" type="Node2D" unique_id=1867772191]
+
+[node name="HWall1" type="Area2D" parent="." unique_id=1657791374 groups=["EnemyAttacks"]]
+position = Vector2(2, 11)
+scale = Vector2(3, 3)
+script = ExtResource("1_pbuk7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HWall1" unique_id=1395913695]
+shape = SubResource("SegmentShape2D_jjn21")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="HWall1" unique_id=1719097605]
+texture_filter = 1
+position = Vector2(-1, -83)
+sprite_frames = SubResource("SpriteFrames_8s2uu")
+
+[node name="VWall2" type="Area2D" parent="." unique_id=2000967764 groups=["EnemyAttacks"]]
+texture_filter = 1
+position = Vector2(0, 21)
+scale = Vector2(3, 3)
+script = ExtResource("3_8s2uu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VWall2" unique_id=1414138107]
+shape = SubResource("SegmentShape2D_n3mwj")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="VWall2" unique_id=556473067]
+texture_filter = 1
+position = Vector2(-66, -20)
+sprite_frames = SubResource("SpriteFrames_nn848")
+
+[node name="HWall3" type="Area2D" parent="." unique_id=1560652070 groups=["EnemyAttacks"]]
+position = Vector2(3, 405)
+scale = Vector2(3, 3)
+script = ExtResource("4_1olmp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HWall3" unique_id=87387717]
+shape = SubResource("SegmentShape2D_jjn21")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="HWall3" unique_id=1646864268]
+texture_filter = 1
+position = Vector2(-1, -83)
+sprite_frames = SubResource("SpriteFrames_8s2uu")
+
+[node name="VWall4" type="Area2D" parent="." unique_id=675809293 groups=["EnemyAttacks"]]
+position = Vector2(394, 23)
+scale = Vector2(3, 3)
+script = ExtResource("5_nn848")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="VWall4" unique_id=1446763138]
+shape = SubResource("SegmentShape2D_n3mwj")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="VWall4" unique_id=1145234870]
+texture_filter = 1
+position = Vector2(-66, -20)
+sprite_frames = SubResource("SpriteFrames_nn848")
